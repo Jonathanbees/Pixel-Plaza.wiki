@@ -25,6 +25,11 @@ Run the following command to install Pint via Composer:
 ´´´
 composer require laravel/pint --dev
 ´´´
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
 This will add Pint to your project as a development dependency.
 
 
