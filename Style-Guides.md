@@ -22,13 +22,8 @@ To install Laravel Pint in the Pixel Plaza project, follow these steps:
 Open your terminal and navigate to the *project directory*.
 Run the following command to install Pint via Composer:
 
-´´´
+```bash
 composer require laravel/pint --dev
-´´´
-```
-function test() {
-  console.log("notice the blank line before this function?");
-}
 ```
 This will add Pint to your project as a development dependency.
 
@@ -36,9 +31,9 @@ This will add Pint to your project as a development dependency.
 ### How to Run Laravel Pint
 Once Pint is installed, you can easily check and fix the formatting of your code by running:
 
-´´´
+```bash
 ./vendor/bin/pint
-´´´
+```
 This command will scan the code in your project and automatically format any files that don’t meet the defined style rules.
 
 *Why Use Pint?*
