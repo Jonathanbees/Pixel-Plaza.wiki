@@ -6,9 +6,12 @@ Welcome to the *Pixel Plaza* project! To ensure consistency, maintainability, an
 - **Interoperable:** Our code can easily integrate with other PHP projects that follow PSR.
 - **Maintainable:** Standardized code makes it easier to debug, test, and extend as the project grows.
 
-## PHP-FIG and PSR Standards
+## PHP-FIG PSR-1 Standards
 
 Pixel Plaza follows the coding standards set by the **PHP Framework Interoperability Group (PHP-FIG)**. These standards are known as PHP Standard Recommendations (PSR). The main purpose of using these standards is to ensure that our code is clean, easy to read, and adheres to industry best practices.
+
+In this case, we will use PSR-1
+https://www.php-fig.org/psr/psr-1/
 
 # Laravel Pint: Automated Code Formatting
 To help us keep the code formatted according to PSR and other style guidelines, we use *Laravel Pint*. This is an opinionated code formatter that helps ensure our code is always neat and follows the correct style rules.
