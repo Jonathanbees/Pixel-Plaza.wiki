@@ -1,7 +1,7 @@
 Delivery 1
 
 # Logo
-![Pixel plaza](https://github.com/user-attachments/assets/673b669a-f180-4224-bff6-0b1acec66681)
+![Pixel_plaza](https://github.com/user-attachments/assets/ca6c0065-7e82-43b3-998d-a1077e38fef0)
 
 # Verbal Model
 Welcome to Pixel Plaza, your ultimate destination for purchasing the best video games at unbeatable prices. Our mission is to provide an immersive and seamless shopping experience, where gaming enthusiasts can not only find their favorite titles but also engage with a passionate community.
