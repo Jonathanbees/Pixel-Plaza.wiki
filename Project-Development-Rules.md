@@ -15,4 +15,5 @@ Route::get('/admin/games', 'App\Http\Controllers\AdminGameController@index')->na
 return view('game.show')->with('viewData', $viewData);
 ```
 # Formating and structure
-- The project should use [Pint](https://github.com/laravel/pint)
+- The project should use [Pint](https://github.com/laravel/pint) for automated code formatting
+- The project should use [Languages Files](https://laravel.com/docs/11.x/localization) lang to store translations centralizing the text management to support better multilingual and text updates
