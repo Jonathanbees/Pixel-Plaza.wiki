@@ -35,3 +35,7 @@ Administrators will have powerful tools to manage inventory, create new products
 
 
 # Architecture Diagram
+
+![Diagrama arquitectura TEIS](https://github.com/user-attachments/assets/cb88dc48-ae64-4911-9c67-0263d36567a3)
+
+
