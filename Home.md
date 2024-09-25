@@ -30,3 +30,6 @@ Our AI-powered review balancing tool sets us apart, allowing administrators to l
 - [Deliverable 1](https://github.com/Jonathanbees/Pixel-Plaza/wiki/Deliverable-1)  
 - [Programmation Style Guide](https://github.com/Jonathanbees/Pixel-Plaza/wiki/Programmation-Style-Guide)  
 - [Programming Rules](https://github.com/Jonathanbees/Pixel-Plaza/wiki/Programming-Rules)  
+- [Deployment](http://35.239.131.250/)
+- [Interesting Functionalities](https://github.com/Jonathanbees/Pixel-Plaza/wiki/Interesting-Functionalities)
+- [Screenshots](https://github.com/Jonathanbees/Pixel-Plaza/wiki/Screenshots)
