@@ -11,6 +11,9 @@
 
 ![image](https://github.com/user-attachments/assets/df81c515-40b9-4702-82f4-a923d7b5eb84)
 
+(As admin, this button will appear)  
+![image](https://github.com/user-attachments/assets/d993808e-58e6-4124-9bc8-50e5aded26e1)
+
 # 2. **Search Game by Name**  
    Users can search for a game by its name, providing a quick and efficient way to find specific titles.  
    - **File:** `app\Http\Controllers\GameController.php`  
