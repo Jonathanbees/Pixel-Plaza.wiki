@@ -1,4 +1,4 @@
-# Game Store Platform
+# PIXEL PLAZA
 
 ## Project Description
 Our platform is a comprehensive online game store, similar to Steam, where users can browse a wide selection of games, add them to their shopping cart, and place orders. Users can also leave reviews for games and manage their own game publishing company. The platform's unique feature is that administrators can use AI (Gemini) to generate a balanced review summary for each game at the press of a button. Users can upgrade to become administrators and access exclusive functions like creating, reading, updating, and deleting (CRUD) games, categories, companies, and users.
@@ -25,7 +25,7 @@ Our AI-powered review balancing tool sets us apart, allowing administrators to l
 - CRUD for Companies
 - CRUD for Users
 
-# Links
+## Links
 
 - [Deliverable 1](https://github.com/Jonathanbees/Pixel-Plaza/wiki/Deliverable-1)  
 - [Programming Style Guide](https://github.com/Jonathanbees/Pixel-Plaza/wiki/Programming-Style-Guide)  
