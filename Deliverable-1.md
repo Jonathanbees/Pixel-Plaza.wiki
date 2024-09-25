@@ -34,7 +34,8 @@ Additionally, users can view the most purchased games overall, by category, and 
 
 # 4. Architecture Diagram
 
-![Diagrama arquitectura TEIS](https://github.com/user-attachments/assets/0641f7f8-599a-4f13-83ba-3ee5e827005a)
+
+![Diagrama arquitectura TEIS (2)](https://github.com/user-attachments/assets/689a9053-5a46-4fd4-85cb-9bbbcfd4c64d)
 
 
 See Architecture Diagram <a href="https://drive.google.com/file/d/15RmvXsR4r9Rnm4zAcqFEtLwwp4amJLB8/view?usp=sharing">Here</a>.
