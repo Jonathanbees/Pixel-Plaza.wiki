@@ -27,9 +27,9 @@ Additionally, users can view the most purchased games overall, by category, and 
 - **Administrator Tools:** Game publishers will have streamlined tools to manage content and gain AI-driven insights.
 - **AI-Powered Features:** The use of AI ensures that review summaries are accurate, helping users make informed decisions.
 
-# 3. UML diagram
+# 3. Class Diagram
 
-![DiagramaClasesSoftware](https://github.com/user-attachments/assets/2a93a804-1032-4088-b3b1-c290b46dae34)
+![Diagrama de clases Juegos](https://github.com/user-attachments/assets/2fe89dcd-7e1c-4696-9da4-9424875c3703)
 
 
 # 4. Architecture Diagram
