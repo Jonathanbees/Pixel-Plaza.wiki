@@ -20,7 +20,7 @@
 ## Example of Key-Value Syntax in Routes
 - When redirecting or accessing a route from the frontend, the syntax should use key-value pairs, especially when passing attributes like `id`. Example:
     ```php
-    return redirect()->route('game.show', ['id' => $game->getId()]);
+    ... href"{{ route('game.show', ['id' => $game->getId()]) }} ...
     ```
     This ensures that routes are clean and model attributes are accessed via their getters.
 
