@@ -31,6 +31,7 @@ Additionally, users can view the most purchased games overall, by category, and 
 
 ![Diagrama de clases Juegos](https://github.com/user-attachments/assets/2fe89dcd-7e1c-4696-9da4-9424875c3703)
 
+See Class Diagram <a href="https://lucid.app/lucidchart/df91b417-949f-4dea-866d-fbe99d37f63c/edit?viewport_loc=1984%2C-978%2C2384%2C892%2C0_0&invitationId=inv_a76de3e3-f20c-4f50-9c14-1ddf42b85f41">Here</a>.
 
 # 4. Architecture Diagram
 
