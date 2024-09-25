@@ -1,11 +1,12 @@
-# Logo
+# 1. Logo
 ![Pixel_plaza](https://github.com/user-attachments/assets/ca6c0065-7e82-43b3-998d-a1077e38fef0)
 
-# Verbal Model
+# 2. Verbal Model
 
+## 2.1. Project Explanation
 The project involves developing a comprehensive online game store platform called *Pixel Plaza*. Similar to Steam, *Pixel Plaza* allows users to browse a wide variety of video games, add them to a shopping cart, place orders, and leave reviews. What sets the platform apart is its integration of AI technology (Gemini), enabling administrators to generate balanced reviews at the click of a button. In addition, users have the opportunity to create their own game publishing companies, becoming administrators with access to advanced features like CRUD operations on games, categories, companies, and users.
 
-## Project Scope
+## 2.2. Project Scope
 
 The platform will focus on three main areas:
 1. **User Shopping and Review Experience:** Users can browse, purchase games, and leave detailed reviews.
@@ -14,24 +15,24 @@ The platform will focus on three main areas:
 
 Additionally, users can view the most purchased games overall, by category, and by company, enhancing their purchasing decisions.
 
-## Stakeholders
+## 2.3. Stakeholders
 
 - **End Users (Gamers):** They will enjoy an engaging shopping experience with reviews, top purchased games, and community interactions.
 - **Administrators (Game Publishers/Creators):** They will have the tools to manage game listings and companies and leverage AI for deeper insights.
 - **Developers and the Pixel Plaza Team:** Responsible for ensuring a seamless platform with regular updates, data accuracy, and user engagement.
 
-## Benefits of the Proposal
+## 2.4. Benefits of the Proposal
 
 - **Enhanced User Experience:** Gamers can easily find and purchase games, leave reviews, and engage with the community.
 - **Administrator Tools:** Game publishers will have streamlined tools to manage content and gain AI-driven insights.
 - **AI-Powered Features:** The use of AI ensures that review summaries are accurate, helping users make informed decisions.
 
-# UML diagram
+# 3. UML diagram
 
 ![DiagramaClasesSoftware](https://github.com/user-attachments/assets/2a93a804-1032-4088-b3b1-c290b46dae34)
 
 
-# Architecture Diagram
+# 4. Architecture Diagram
 
 ![Diagrama arquitectura TEIS](https://github.com/user-attachments/assets/0641f7f8-599a-4f13-83ba-3ee5e827005a)
 
