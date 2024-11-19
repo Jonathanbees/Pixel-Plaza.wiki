@@ -33,7 +33,7 @@ Once Pint is installed, you can execute the following command in the terminal lo
 ```
 This command will scan the code in your project and automatically format any files and fixed it, like identation, position of the parentheses, etc.
 
-*You can also execute laravel into a single folder or specific route as follows:
+*You can also execute laravel into a single folder or specific route as follows*:
 
 ```bash
 ./vendor/bin/pint app/Models
