@@ -20,7 +20,7 @@ To help us keep the code formatted according to PSR and other style guidelines, 
 Pint is a tool built specifically for Laravel projects, and it automatically formats your PHP code according to predefined rules. It works similarly to tools like Prettier for JavaScript, ensuring that everyone’s code is formatted the same way. This makes it much easier to review and collaborate on code since all contributors follow the same formatting standards.
 
 ### Installation of laravel pint
-**Laravel Pint** is automatically installed with all new Laravel applications, allowing you to fix code style issues immediately. By default, it requires no configuration and enforces Laravel's default coding style. However, for older applications, you may install Laravel Pint via Composer:
+**Laravel Pint** is automatically installed with all new Laravel applications, allowing you to fix code style issues immediately. By default, it requires no configuration and enforces Laravel's default coding style. However, for older applications, you may install Laravel Pint via Composer, so, open the terminal and execute:
 
 ```bash
 composer require laravel/pint --dev
