@@ -19,25 +19,25 @@ To help us keep the code formatted according to PSR and other style guidelines, 
 ## What is Laravel Pint?
 Pint is a tool built specifically for Laravel projects, and it automatically formats your PHP code according to predefined rules. It works similarly to tools like Prettier for JavaScript, ensuring that everyone’s code is formatted the same way. This makes it much easier to review and collaborate on code since all contributors follow the same formatting standards.
 
-### How to Install Laravel Pint
-To install Laravel Pint in the Pixel Plaza project, follow these steps:
-
-Open your terminal and navigate to the *project directory*.
-Run the following command to install Pint via Composer:
+### Installation of laravel pint
+**Laravel Pint** is automatically installed with all new Laravel applications, allowing you to fix code style issues immediately. By default, it requires no configuration and enforces Laravel's default coding style. However, for older applications, you may install Laravel Pint via Composer:
 
 ```bash
 composer require laravel/pint --dev
 ```
-This will add Pint to your project as a development dependency.
-
-
-### How to Run Laravel Pint
-Once Pint is installed, you can easily check and fix the formatting of your code by running:
+### Run Laravel Pint
+Once Pint is installed, you can execute the following command in the terminal located in whatever folder that is into the root of the laravel project.
 
 ```bash
 ./vendor/bin/pint
 ```
-This command will scan the code in your project and automatically format any files that don’t meet the defined style rules.
+This command will scan the code in your project and automatically format any files and fixed it, like identation, position of the parentheses, etc.
+
+*You can also execute laravel into a single folder or specific route as follows:
+
+```bash
+./vendor/bin/pint app/Models
+```
 
 *Why Use Pint?*
 
