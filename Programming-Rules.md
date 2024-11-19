@@ -39,9 +39,7 @@
 - Annotate each model with a comment listing its attributes and relationships.
 - Include a factory for seeding data.
 - Avoid creating models or controllers for intermediate tables in many-to-many relationships unless the table includes additional attributes.
-- The attributes that are foreign keys needs a `(Foreign key)` mark at the end of its comment in the attributes comment, and a `// Foreign key` comment above it's principal function. The principal function is the basic one (not get, set, add or remove, just the one with the name of the other table).
-
-Example:
+- The attributes that are foreign keys needs a `(Foreign key)` mark at the end of its comment in the attributes comment, and a `// Foreign key` comment above it's principal function. The principal function is the basic one (not get, set, add or remove, just the one with the name of the other table), e.g.: 
 ```PHP
 (In CustomUser, there's a foreign key to Order, a one to many relationship.)
 // app\Models\CustomUser.php
