@@ -25,6 +25,15 @@ Our AI-powered review balancing tool sets us apart, allowing administrators to l
 - CRUD for Companies
 - CRUD for Users
 
+## Class diagram
+![Diagrama de clases Juegos](https://github.com/user-attachments/assets/ae89178b-5f82-41de-a571-5a2aed5a7f69)
+
+
+
+## Architecture diagram
+![Diagrama arquitectura TEIS (1)](https://github.com/user-attachments/assets/366f5861-4139-4a43-907a-1971cc389759)
+
+
 ## Links
 
 - [Deliverable 1](https://github.com/Jonathanbees/Pixel-Plaza/wiki/Deliverable-1)  
