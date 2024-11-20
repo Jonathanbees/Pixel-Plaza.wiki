@@ -31,7 +31,8 @@ Our AI-powered review balancing tool sets us apart, allowing administrators to l
 
 
 ## Architecture diagram
-![Diagrama arquitectura TEIS (1)](https://github.com/user-attachments/assets/366f5861-4139-4a43-907a-1971cc389759)
+![Diagrama arquitectura TEIS (4)](https://github.com/user-attachments/assets/8f4d4ef1-8681-4643-9bd2-164201503d80)
+
 
 
 ## Links
